@@ -1,0 +1,5 @@
+GT Moto Peças — parte SITE (vitrine/catálogo)
+=============================================
+Esta pasta é só a vitrine pública (a página que o cliente vê).
+Ela NÃO funciona sozinha: o catálogo é lido do servidor (painel-adm).
+Para rodar tudo, siga o LEIA-ME.txt da raiz do ZIP.

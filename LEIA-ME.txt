@@ -1,0 +1,30 @@
+GT Moto Peças — pacote completo (site + Painel ADM)
+====================================================
+
+O QUE TEM AQUI
+- site/       -> a vitrine pública (o que o cliente vê)
+- painel-adm/ -> o servidor + Painel ADM (login, banco de dados)
+Os dois ficam juntos porque a vitrine lê as peças do servidor.
+
+PARA RODAR (precisa de Node.js 22 instalado: https://nodejs.org)
+1) Crie o arquivo  painel-adm/.env  copiando o modelo:
+       copie o arquivo  painel-adm/.env.example  para  painel-adm/.env
+   e preencha:
+       DATABASE_URL=mysql://USUARIO:SENHA@HOST:PORTA/BANCO?ssl={"rejectUnauthorized":true}
+       OWNER_EMAIL=seu-e-mail
+       OWNER_INITIAL_PASSWORD=sua-senha-com-10-ou-mais-caracteres
+   (Nunca coloque esses valores em prints ou chats públicos.)
+2) Dentro da pasta painel-adm, instale e ligue:
+       npm ci
+       npm run migrate
+       npm start
+3) Abra no navegador:
+       Site:        http://localhost:3000/
+       Painel ADM:  http://localhost:3000/adm
+
+SEM BANCO MYSQL? A vitrine abre, mas o catálogo fica vazio e o ADM
+não salva nada. Para o ADM salvar peças, o banco precisa existir.
+
+HOSPEDAGEM: suba a pasta inteira (site/ + painel-adm/) para um
+servidor com Node.js (ou use o Dockerfile da pasta painel-adm),
+configure o .env no painel da hospedagem e rode "npm start".

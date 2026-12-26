@@ -1,0 +1,17 @@
+{
+  "name": "gt-moto-pecas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "migrate": "node --env-file-if-exists=.env migrate.mjs",
+    "check": "node --check server.mjs && node --check db.mjs && node --check security.mjs && node --check mail.mjs && node --check migrate.mjs"
+  },
+  "dependencies": {
+    "mysql2": "3.27.0"
+  }
+}

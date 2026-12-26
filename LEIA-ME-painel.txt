@@ -1,0 +1,4 @@
+GT Moto Peças — parte PAINEL ADM (servidor + banco)
+==================================================
+Aqui estão o servidor, o login seguro e a conexão com o banco MySQL.
+O Painel ADM abre em:  http://localhost:3000/adm
